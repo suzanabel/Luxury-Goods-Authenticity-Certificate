@@ -1,0 +1,11 @@
+[project]
+name = "authenticity"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.luxury]
+path = "contracts/luxury.clar"
+depends_on = []
